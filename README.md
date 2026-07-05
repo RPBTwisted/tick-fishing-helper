@@ -101,11 +101,11 @@ submit it to the Plugin Hub.
 
 ## Config highlights
 
-- **Timer method** — knife + log, or herb + tar
-- **Eat roe/caviar** + **threshold** — enables the eat variant above
-- **Cycle length** — 3 for 3-tick, 2 for 2-tick methods
-- **Tick sound / volume** — audible metronome using the GE plop sounds
-- **Action / secondary colors** — now-click vs next-click colors
+- **Timer method** - knife + log, or herb + tar
+- **Eat roe/caviar** + **threshold** - enables the eat variant above
+- **Cycle length** - 3 for 3-tick, 2 for 2-tick methods
+- **Tick sound / volume** - audible metronome using the GE plop sounds
+- **Action / secondary colors** - now-click vs next-click colors
 
 ## Fair-play note
 
