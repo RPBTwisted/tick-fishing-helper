@@ -1,0 +1,59 @@
+plugins {
+	id 'java'
+}
+
+repositories {
+	mavenLocal()
+	maven {
+		url = uri('https://repo.runelite.net')
+	}
+	mavenCentral()
+}
+
+def runeLiteVersion = 'latest.release'
+
+dependencies {
+	compileOnly group: 'net.runelite', name: 'client', version: runeLiteVersion
+
+	compileOnly 'org.projectlombok:lombok:1.18.36'
+	annotationProcessor 'org.projectlombok:lombok:1.18.36'
+
+	testImplementation 'junit:junit:4.13.2'
+	testImplementation group: 'net.runelite', name: 'client', version: runeLiteVersion
+}
+
+group = 'com.tickfishing'
+version = '1.0-SNAPSHOT'
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_11
+	targetCompatibility = JavaVersion.VERSION_11
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.encoding = 'UTF-8'
+}
+
+// The test source set only holds the RuneLite dev launcher, not JUnit tests.
+// The property only exists on Gradle 9+, and older Gradle doesn't need it.
+if (GradleVersion.current() >= GradleVersion.version('9.0')) {
+	test {
+		failOnNoDiscoveredTests = false
+	}
+}
+
+// Launches RuneLite with this plugin loaded, for local testing:
+//   gradlew runClient
+tasks.register('runClient', JavaExec) {
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.tickfishing.TickFishingPluginTest'
+	jvmArgs = ['-ea']
+}
+
+// Copies the plugin jar into RuneLite's sideloaded-plugins folder so the
+// normal client picks it up (requires the client to run with --developer-mode):
+//   gradle deploy
+tasks.register('deploy', Copy) {
+	from tasks.named('jar')
+	into new File(System.getProperty('user.home'), '.runelite/sideloaded-plugins')
+}
