@@ -4,24 +4,24 @@ A RuneLite plugin that makes 3-tick barbarian fishing learnable by telling you
 **exactly what to click next**, click by click, instead of leaving you to keep
 the rhythm and the click order in your head.
 
-It is a visual/audio guide only — it never clicks or moves anything for you.
+It is a visual/audio guide only - it never clicks or moves anything for you.
 
 ## What it does
 
-- **Click sequencer** — an overlay lists every click of the current cycle and
+- **Click sequencer** - an overlay lists every click of the current cycle and
   highlights the next one. It advances as you click (it listens to your actual
   menu clicks) and re-anchors itself on every Fishing XP drop.
-- **Inventory highlights** — the item you should click *right now* glows in the
+- **Inventory highlights** - the item you should click *right now* glows in the
   action color (green by default); the item after it gets a dimmer preview
   outline so your cursor can head there early.
-- **Fishing spot highlight** — spots are always outlined, and turn the action
+- **Fishing spot highlight** - spots are always outlined, and turn the action
   color on the click where you should re-click the spot.
-- **Tick metronome** — pips showing your position in the 3-tick cycle, plus an
+- **Tick metronome** - pips showing your position in the 3-tick cycle, plus an
   optional sound each game tick with a distinct sound on the action tick.
 
 ## The sequences it guides
 
-Tick 1 of every cycle is the tick you receive Fishing XP — the skilling timer
+Tick 1 of every cycle is the tick you receive Fishing XP - the skilling timer
 is 0 on that tick, so the timer delay must happen *on* it.
 
 | Situation | Clicks |
@@ -110,6 +110,6 @@ submit it to the Plugin Hub.
 ## Fair-play note
 
 This plugin only draws overlays and plays sounds based on information the
-game client already shows you. All inputs are your own — that keeps it within
+game client already shows you. All inputs are your own - that keeps it within
 Jagex's third-party client rules, same category as Plugin Hub metronome and
 fishing plugins.
