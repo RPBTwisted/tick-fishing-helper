@@ -46,13 +46,13 @@ order. The cycle length is configurable (2–5) for 2-tick variants.
 
 ## Warnings it gives you
 
-- **Missing supplies** — a red overlay line if your inventory lacks what the
+- **Missing supplies** - a red overlay line if your inventory lacks what the
   current method needs (log, knife, herb, swamp tar, pestle & mortar).
-- **Accidental completion** — if you gain Fletching XP (log became a stock) or
+- **Accidental completion** - if you gain Fletching XP (log became a stock) or
   Herblore XP (herb tar actually got made), a red alert tells you the timer
   action completed instead of being interrupted, so you know that cycle broke
   and why your log is gone.
-- **Eat mode incoming** — with eat mode on, your roe/caviar shows an x/x
+- **Eat mode incoming** - with eat mode on, your roe/caviar shows an x/x
   progress counter (like an item charge count) toward the eat threshold, and
   gets an outline in the dedicated eat-warning color (cyan by default,
   distinct from the next-step orange) starting a couple of catches before the
